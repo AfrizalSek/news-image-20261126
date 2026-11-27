@@ -8,14 +8,14 @@ A one-page newspaper that sums up the world's news of Thursday 26 November 2026,
 
 ## The paper
 
-`main.py` (Python 3.13, standard library only) draws `entry.png`, 1024 by 1024 pixels, under 1 MiB. It carries its own 5x7 bitmap type and its own PNG encoder, so it needs no fonts, no image libraries and no network. Running it twice writes byte-identical files.
+`main.py` (Python 3.13, standard library only) draws `entry.png`, 1024 by 1024 pixels, under 1 MiB. It carries its own serif type (a small TrueType rasterizer over the bundled Liberation Serif fonts, OFL-licensed) and its own PNG encoder, so it needs no image libraries and no network. Running it twice writes byte-identical files.
 
 Inside the page:
 
-- **34 stories from 26 November 2026 alone**, across 7 regions: Europe 8, Middle East 5, Africa 4, Asia 6, Americas 6, Oceania 3, World 2.
-- **Two lead stories**: Trump's new tariffs on 14 trading partners, and Russian missile strikes on Kyiv and grain ships off Odesa.
-- **Drawn scenes** for the leads and every brief: tariff charts, a missile over Kyiv, a grain ship, a refinery fire, the Ebola virus, a parade balloon, and more.
-- **THE DAY IN NUMBERS**: 14 partners tariffed, 31 killed in the Egypt tunnel fire, 12,000+ Ebola cases in Congo, 9 killed in Gaza, 100 years of the Macy's parade, Bitcoin above $60,000.
+- **44 stories from 26 November 2026 alone**, across 10 regions: Europe 8, Middle East 7, N. America 6, Oceania/World 6, Russia-Ukraine 4, E. Asia 3, S. Asia 3, S. America 3, Africa 2, Sub-Saharan 2.
+- **Three lead stories**: Trump's new tariffs on 14 trading partners, Russian missile strikes on Kyiv and grain ships off Odesa, and the Cairo tunnel fire that killed 31 — each with a WHY IT MATTERS line underneath.
+- **Drawn scenes** for the leads and every brief: a tariff bar chart, a missile over Kyiv, a tunnel fire, an Ebola cases-vs-deaths chart, a UK migration chart (944K → 204K → 77K), a Bitcoin price line, and more. Every medium story gets a rich scene with dataviz inside it.
+- **THE DAY IN NUMBERS** as a strip at the top, right under the masthead: 14 partners tariffed, 31 killed in the Egypt tunnel fire, 12,021 Ebola cases in Congo, 77,000 UK net migration, Bitcoin at $60,458, 100 years of the Macy's parade.
 - **THE DAY IN UTC**: the day's key moments on a timeline.
 - **A world map pinned by story number**, so every story can be found by place.
 - **DATE CHECK**: every story happened or was first reported on 26 November 2026. Stories from other days are listed as left out, not smuggled in.
